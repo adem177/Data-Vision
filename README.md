@@ -9,6 +9,7 @@
 ![Chart.js](https://img.shields.io/badge/Chart.js-4.x-F68B1F?logo=chart.js&logoColor=white)
 ![Tests](https://img.shields.io/badge/tests-312%20Python%20%2B%20123%20JS-brightgreen)
 ![Licence](https://img.shields.io/badge/Licence-MIT-green)
+[![Dernière mise à jour](https://img.shields.io/github/last-commit/adem177/Data-Vision?label=derni%C3%A8re%20mise%C3%A0%20jour&color=blue)](https://github.com/adem177/Data-Vision/commits/main)
 
 ## 📚 Sommaire
 
